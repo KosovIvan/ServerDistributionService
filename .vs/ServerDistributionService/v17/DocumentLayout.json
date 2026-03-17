@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0420\u0430\u0431\u043E\u0442\u0430\\\u0422\u0435\u0441\u0442\u043E\u0432\u044B\u0435\\Kaspersky\\ServerDistributionService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C524A6B6-8006-42F9-B8B5-2E2FDA4372DF}|ServerDistributionService\\ServerDistributionService.csproj|c:\\\u0440\u0430\u0431\u043E\u0442\u0430\\\u0442\u0435\u0441\u0442\u043E\u0432\u044B\u0435\\kaspersky\\serverdistributionservice\\serverdistributionservice\\models\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C524A6B6-8006-42F9-B8B5-2E2FDA4372DF}|ServerDistributionService\\ServerDistributionService.csproj|solutionrelative:serverdistributionservice\\models\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C524A6B6-8006-42F9-B8B5-2E2FDA4372DF}|ServerDistributionService\\ServerDistributionService.csproj|c:\\\u0440\u0430\u0431\u043E\u0442\u0430\\\u0442\u0435\u0441\u0442\u043E\u0432\u044B\u0435\\kaspersky\\serverdistributionservice\\serverdistributionservice\\serverdistributionservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C524A6B6-8006-42F9-B8B5-2E2FDA4372DF}|ServerDistributionService\\ServerDistributionService.csproj|solutionrelative:serverdistributionservice\\serverdistributionservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Server.cs",
+              "DocumentMoniker": "C:\\\u0420\u0430\u0431\u043E\u0442\u0430\\\u0422\u0435\u0441\u0442\u043E\u0432\u044B\u0435\\Kaspersky\\ServerDistributionService\\ServerDistributionService\\Models\\Server.cs",
+              "RelativeDocumentMoniker": "ServerDistributionService\\Models\\Server.cs",
+              "ToolTip": "C:\\\u0420\u0430\u0431\u043E\u0442\u0430\\\u0422\u0435\u0441\u0442\u043E\u0432\u044B\u0435\\Kaspersky\\ServerDistributionService\\ServerDistributionService\\Models\\Server.cs",
+              "RelativeToolTip": "ServerDistributionService\\Models\\Server.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T15:52:08.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServerDistributionService",
+              "DocumentMoniker": "C:\\\u0420\u0430\u0431\u043E\u0442\u0430\\\u0422\u0435\u0441\u0442\u043E\u0432\u044B\u0435\\Kaspersky\\ServerDistributionService\\ServerDistributionService\\ServerDistributionService.csproj",
+              "RelativeDocumentMoniker": "ServerDistributionService\\ServerDistributionService.csproj",
+              "ToolTip": "C:\\\u0420\u0430\u0431\u043E\u0442\u0430\\\u0422\u0435\u0441\u0442\u043E\u0432\u044B\u0435\\Kaspersky\\ServerDistributionService\\ServerDistributionService\\ServerDistributionService.csproj",
+              "RelativeToolTip": "ServerDistributionService\\ServerDistributionService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-13T15:36:34.31Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

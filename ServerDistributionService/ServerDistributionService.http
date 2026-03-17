@@ -1,0 +1,6 @@
+@ServerDistributionService_HostAddress = http://localhost:5117
+
+GET {{ServerDistributionService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
